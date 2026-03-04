@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../../研发所任务/新型反应堆压力容器检查机器人/机械臂运动学"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "001Beat"
+	}
+}
