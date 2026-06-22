@@ -46,11 +46,11 @@ export function startVisualLoop(
     if (!light) return;
 
     if (accent === 2) {
-      light.style.backgroundColor = "red";      // 强
+      light.style.backgroundColor = "#e53935";
     } else if (accent === 1) {
-      light.style.backgroundColor = "orange";   // 次强
+      light.style.backgroundColor = "#ff9800";
     } else {
-      light.style.backgroundColor = "#333";     // 弱
+      light.style.backgroundColor = "";
     }
   }
 

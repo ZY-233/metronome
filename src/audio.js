@@ -12,7 +12,7 @@ export async function initAudio() {
 
     // 🎛 Master Gain
     masterGain = audioContext.createGain();
-    masterGain.gain.value = 0.9;
+    masterGain.gain.value = 1.0;
 
     // 🎛 Limiter（防爆音）
     limiter = audioContext.createDynamicsCompressor();
@@ -39,6 +39,12 @@ export function getAudioContext() {
 
 export function setSound(type) {
   currentSound = type;
+}
+
+export function setMasterVolume(value) {
+  if (masterGain) {
+    masterGain.gain.value = value;
+  }
 }
 
 // ==============================
